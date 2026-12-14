@@ -149,4 +149,9 @@ Secrets (`.env`, `credentials.json`, `token.json`) and intermediates (`.tmp/`) a
 
 Python · Google Drive / Docs / Sheets / Gmail APIs · Claude Code (Anthropic) · BeautifulSoup · Windows Task Scheduler · GitHub Pages
 
-Built with AI assistance using **Claude Code**: the agent wrote the code under my direction, and I directed the design, tested each step against real services, and made the decisions above.
+### How this was built
+
+Built with AI assistance using **Claude Code**.
+
+- **My role:** defined the goal and the working rules (the WAT framework in [`CLAUDE.md`](CLAUDE.md) and the research agent's brief), chose the features (Drive reports, email summaries, the Monday weekly watch), set up the Google Cloud project, OAuth publishing, GitHub Pages and Windows scheduling, and checked each step against real services.
+- **Claude Code's role:** wrote the code and workflows, proposed the technical design (including the no-shell split for the scheduled agent), ran the tests, and recorded lessons in the workflows.
