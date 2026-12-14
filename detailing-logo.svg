@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="PRIME Auto Detailing logo">
+  <title>PRIME Auto Detailing</title>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#C9D3DE"/>
+      <stop offset="0.55" stop-color="#7D8A99"/>
+      <stop offset="1" stop-color="#E8EEF4"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F7FA"/>
+      <stop offset="0.5" stop-color="#8E9BAA"/>
+      <stop offset="1" stop-color="#E2E8EF"/>
+    </linearGradient>
+    <radialGradient id="navy" cx="0.5" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#17386A"/>
+      <stop offset="1" stop-color="#071830"/>
+    </radialGradient>
+    <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E6FE0" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#3D9BFF"/>
+      <stop offset="1" stop-color="#9FD0FF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B5F8F"/>
+      <stop offset="1" stop-color="#0C2240"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="256" cy="256" r="246" fill="url(#ring)"/>
+  <circle cx="256" cy="256" r="232" fill="url(#navy)"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#3D9BFF" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Name -->
+  <text x="256" y="196" text-anchor="middle" font-family="'Arial Black', 'Montserrat', Arial, sans-serif" font-weight="900" font-size="66" letter-spacing="6" fill="url(#chrome)">PRIME</text>
+
+  <!-- Shine swoosh -->
+  <path d="M84 352 Q 256 402 432 322 Q 262 380 84 352 Z" fill="url(#swoosh)"/>
+
+  <!-- Car -->
+  <path d="M110 315 L112 292 Q114 282 130 279 L175 272 Q200 240 235 233 L300 231 Q330 233 350 262 L395 272 Q408 276 408 292 L406 315 Z" fill="url(#chrome)"/>
+  <path d="M190 268 Q210 247 238 242 L262 241 L262 268 Z" fill="url(#glass)"/>
+  <path d="M272 241 L299 240 Q321 242 336 266 L272 268 Z" fill="url(#glass)"/>
+  <path d="M122 289 L398 289" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wheels -->
+  <circle cx="166" cy="315" r="29" fill="#071830"/>
+  <circle cx="350" cy="315" r="29" fill="#071830"/>
+  <circle cx="166" cy="315" r="22" fill="#1B2430"/>
+  <circle cx="350" cy="315" r="22" fill="#1B2430"/>
+  <circle cx="166" cy="315" r="12" fill="url(#chrome)"/>
+  <circle cx="350" cy="315" r="12" fill="url(#chrome)"/>
+
+  <!-- Sparkles -->
+  <g fill="#FFFFFF">
+    <path d="M384 198 Q384 214 400 214 Q384 214 384 230 Q384 214 368 214 Q384 214 384 198 Z"/>
+    <path d="M136 226 Q136 236 146 236 Q136 236 136 246 Q136 236 126 236 Q136 236 136 226 Z"/>
+    <path d="M420 262 Q420 268 426 268 Q420 268 420 274 Q420 268 414 268 Q420 268 420 262 Z" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Tagline -->
+  <text x="256" y="412" text-anchor="middle" font-family="'Montserrat', Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="5" fill="#9FD0FF">AUTO DETAILING</text>
+</svg>
