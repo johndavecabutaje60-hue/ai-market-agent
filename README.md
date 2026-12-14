@@ -27,15 +27,13 @@ On top of that, a **Weekly Competitor Watch** runs **every Monday at 6:00 AM**. 
 
 ## Screenshots
 
-| Summary email |
-|---|
-| <img src="docs/screenshots/email.png" width="420" alt="Report summary email"> |
-
-<!-- Add more once available:
-| Google Doc report | Google Sheet table |
+| Summary email | Google Doc report |
 |---|---|
-| <img src="docs/screenshots/report.png" width="420"> | <img src="docs/screenshots/sheet.png" width="420"> |
--->
+| <img src="docs/screenshots/email.png" width="400" alt="Report summary email with logo, summary, conclusion and links"> | <img src="docs/screenshots/report.png" width="400" alt="Google Doc report with logo, answer and competitor table"> |
+
+**Google Sheet table** (competitor shortlist with sources and evidence strength)
+
+<img src="docs/screenshots/sheet.png" alt="Google Sheet with the competitor shortlist">
 
 ## Architecture: the WAT framework
 
